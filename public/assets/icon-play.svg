@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="play btn">
+<path id="Vector" d="M44 22C44 9.84974 34.1503 0 22 0C9.84974 0 0 9.84974 0 22C0 34.1503 9.84974 44 22 44C34.1503 44 44 34.1503 44 22Z" fill="var(--fill-0, black)" fill-opacity="0.3"/>
+<path id="Polygon 1" d="M29 20.2679C30.3333 21.0377 30.3333 22.9623 29 23.7321L20 28.9282C18.6667 29.698 17 28.7358 17 27.1962V16.8038C17 15.2642 18.6667 14.302 20 15.0718L29 20.2679Z" fill="var(--fill-0, white)"/>
+</g>
+</svg>
